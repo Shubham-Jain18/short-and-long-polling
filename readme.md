@@ -10,7 +10,8 @@ Alternative protocols include WebSockets (TCP full-duplex) and Server-Sent Event
 * **Use WebSockets/SSE:** Application requires real-time, low-latency, bidirectional data exchange. Infrastructure must support high concurrent connections without HTTP header overhead per message.
 
 ## Tradeoffs: Short vs. Long Polling
-* **Short Polling:** * **Pros:** Simple implementation. Predictable server resource consumption per request. Transient connections.
+* **Short Polling:** 
+  * **Pros:** Simple implementation. Predictable server resource consumption per request. Transient connections.
   * **Cons:** High network traffic overhead. CPU waste on server processing continuous requests for unchanged data. Artificial latency bound by the polling interval duration.
 * **Long Polling:**
   * **Pros:** Near real-time data delivery. Lower network request volume.
